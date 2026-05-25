@@ -1,3 +1,3 @@
 # The OBS Stack
-## Manage Your Cluster
-![OBS](images/obs-stk.png)
+### Really learn Observability
+![The Stack Image](images/obs-stk.png)
